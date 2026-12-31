@@ -8,7 +8,7 @@ import './index.css'
 
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       {/* Language sits outermost: switching it re-renders the app in place,
           so onboarding state below is never remounted and the tour keeps
           whichever stop it was on. */}
